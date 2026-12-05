@@ -14,7 +14,7 @@ def _load_palettes() -> dict:
         with PALETTE_FILE.open(encoding="utf-8") as palette_file:
             palettes = json.load(palette_file)
     except (OSError, json.JSONDecodeError) as error:
-        raise RuntimeError(f"Could not load the ToneMatch palettes at {PALETTE_FILE}.") from error
+        raise RuntimeError(f"Could not load the Chameleo palettes at {PALETTE_FILE}.") from error
     required = {"Spring", "Summer", "Autumn", "Winter"}
     if not isinstance(palettes, dict) or set(palettes) != required:
         raise ValueError("The palette data must define Spring, Summer, Autumn, and Winter.")

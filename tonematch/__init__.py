@@ -1,1 +1,1 @@
-"""Core analysis modules for ToneMatch."""
+"""Core analysis modules for Chameleo."""

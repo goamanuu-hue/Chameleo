@@ -45,7 +45,7 @@ def _landmarker_model_path() -> Path:
     model_path.parent.mkdir(parents=True, exist_ok=True)
     temporary_path: Path | None = None
     try:
-        request = Request(MODEL_URL, headers={"User-Agent": "ToneMatch/1.0"})
+        request = Request(MODEL_URL, headers={"User-Agent": "Chameleo/1.0"})
         with urlopen(request, timeout=30) as response:
             model_bytes = response.read(20_000_001)
         if len(model_bytes) < 100_000 or len(model_bytes) > 20_000_000:

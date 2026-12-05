@@ -14,7 +14,7 @@ Chameleo is a local Streamlit app that samples approximate visible skin color fr
 
 ## Requirements
 
-- Python 3.10 or newer with a MediaPipe wheel available for your operating system. MediaPipe 1.x uses the Face Landmarker task; on first use, ToneMatch downloads its public model from Google's MediaPipe model storage and caches it under `~/.cache/tonematch`. Set `TONEMATCH_FACE_MODEL` to use an existing local model instead.
+- Python 3.10 or newer with a MediaPipe wheel available for your operating system. MediaPipe 1.x uses the Face Landmarker task; on first use, Chameleo downloads its public model from Google's MediaPipe model storage and caches it under `~/.cache/tonematch`. Set `TONEMATCH_FACE_MODEL` to use an existing local model instead.
 - A webcam is optional. Webcam capture depends on browser permission and device support.
 
 ## Run locally
@@ -66,7 +66,7 @@ tests/
 
 ## Method and limitations
 
-The MediaPipe face mesh/landmarker is used to establish a face-relative bounding box. ToneMatch samples fixed proportional regions near the center forehead and both cheeks; these are approximations, not a semantic skin segmentation model. Broad LAB/HSV checks filter some extreme pixels, then K-means isolates a dominant cluster and the median of that cluster represents the visible color. LAB and HSV are useful descriptions of the sampled image pixels, not direct measurements of natural skin.
+The MediaPipe face mesh/landmarker is used to establish a face-relative bounding box. Chameleo samples fixed proportional regions near the center forehead and both cheeks; these are approximations, not a semantic skin segmentation model. Broad LAB/HSV checks filter some extreme pixels, then K-means isolates a dominant cluster and the median of that cluster represents the visible color. LAB and HSV are useful descriptions of the sampled image pixels, not direct measurements of natural skin.
 
 Undertone is inferred from the relative LAB a*/b* axes. Seasonal grouping uses the estimated undertone and approximate lightness/chroma to select a palette. It does not evaluate hair, eyes, overall contrast, draping response, or personal preference; skin RGB alone cannot reliably establish a season. Results are intentionally described as a starting point.
 

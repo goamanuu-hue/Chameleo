@@ -17,7 +17,7 @@ from tonematch.undertone import estimate_undertone
 
 
 st.set_page_config(
-    page_title="ToneMatch | Personal Color Analyzer",
+    page_title="Chameleo | Personal Color Analyzer",
     page_icon="✦",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -104,7 +104,7 @@ def show_home() -> None:
         <div class="hero">
           <div class="eyebrow">Personal color, thoughtfully explored</div>
           <h1>Find the colors<br>that feel like you.</h1>
-          <p>ToneMatch turns a well-lit portrait into a considered starting point for your wardrobe—never a rulebook.</p>
+          <p>Chameleo turns a well-lit portrait into a considered starting point for your wardrobe—never a rulebook.</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -125,7 +125,7 @@ def show_home() -> None:
 
 def show_analysis() -> None:
     st.title("Analyze my colors")
-    st.write("Upload a portrait or take a photo. Your image is processed locally for this session and is not saved by ToneMatch.")
+    st.write("Upload a portrait or take a photo. Your image is processed locally for this session and is not saved by Chameleo.")
     uploaded = st.file_uploader("Choose a portrait", type=["jpg", "jpeg", "png"], max_upload_size=15)
     camera = st.camera_input("Or use your camera")
     source = camera if camera is not None else uploaded
@@ -194,7 +194,7 @@ def show_results(image_rgb: np.ndarray, faces: list[FaceRegion], result: dict) -
     st.divider()
     st.subheader("Colors that may suit you")
     st.write(
-        "After you analyze your photo, ToneMatch uses your estimated undertone and "
+        "After you analyze your photo, Chameleo uses your estimated undertone and "
         "season to choose clothing colors to try. These are suggestions, not rules."
     )
 
@@ -266,7 +266,7 @@ def show_results(image_rgb: np.ndarray, faces: list[FaceRegion], result: dict) -
             )
 
     report = {
-        "application": "ToneMatch",
+        "application": "Chameleo",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "face_count": skin.face_count,
         "selected_face": result["face_index"] + 1,
@@ -288,7 +288,7 @@ def show_results(image_rgb: np.ndarray, faces: list[FaceRegion], result: dict) -
     st.download_button(
         "Download analysis report (JSON)",
         data=json.dumps(report, indent=2),
-        file_name="tonematch-analysis.json",
+        file_name="chameleo-analysis.json",
         mime="application/json",
     )
 
@@ -375,26 +375,26 @@ def show_all_palettes() -> None:
 
 
 def show_about() -> None:
-    st.title("About ToneMatch")
+    st.title("About Chameleo")
     st.markdown(
         """
         <div class="card">
         <h3>A useful estimate, not a verdict</h3>
-        <p>ToneMatch detects facial landmarks with MediaPipe and samples approximate forehead and cheek regions. OpenCV converts the representative color into LAB and HSV; clustering helps reduce the influence of a few unusual pixels. Lighting checks flag some common photo-quality problems.</p>
+        <p>Chameleo detects facial landmarks with MediaPipe and samples approximate forehead and cheek regions. OpenCV converts the representative color into LAB and HSV; clustering helps reduce the influence of a few unusual pixels. Lighting checks flag some common photo-quality problems.</p>
         <p>Undertone and seasonal direction are heuristics. A single skin-color measurement cannot reliably determine a person's season or account for hair, eyes, contrast, makeup, camera white balance, or individual taste. Treat the results as an invitation to experiment.</p>
         <h3>Privacy by design</h3>
-        <p>Analysis runs locally in the Streamlit process. ToneMatch does not upload or persist the photo. The downloadable report contains derived measurements and palette suggestions, not the photograph.</p>
+        <p>Analysis runs locally in the Streamlit process. Chameleo does not upload or persist the photo. The downloadable report contains derived measurements and palette suggestions, not the photograph.</p>
         </div>
         """,
         unsafe_allow_html=True,
     )
-    st.caption("ToneMatch is an educational style tool and does not provide medical or dermatological advice.")
+    st.caption("Chameleo is an educational style tool and does not provide medical or dermatological advice.")
 
 
 def main() -> None:
     apply_styles()
     with st.sidebar:
-        st.markdown(f'<div class="eyebrow">✦ ToneMatch</div><h2 style="margin-top:.25rem">Color, made personal.</h2>', unsafe_allow_html=True)
+        st.markdown(f'<div class="eyebrow">✦ Chameleo</div><h2 style="margin-top:.25rem">Color, made personal.</h2>', unsafe_allow_html=True)
         page = st.radio(
             "Navigate",
             ["Home", "Analyze My Colors", "Color Palettes", "About"],
