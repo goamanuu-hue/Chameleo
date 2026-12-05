@@ -1,0 +1,6 @@
+streamlit>=1.41,<2
+opencv-python-headless>=4.10,<6
+mediapipe>=0.10.14,<2
+numpy>=1.26,<3
+Pillow>=10.4,<13
+scikit-learn>=1.5,<2

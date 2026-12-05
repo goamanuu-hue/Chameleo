@@ -1,0 +1,106 @@
+{
+  "Spring": {
+    "description": "Light, lively colors with a warm or fresh feel.",
+    "recommended": [
+      {"name": "Warm ivory", "hex": "#F4E7CE", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Peach", "hex": "#F2A47A", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Coral", "hex": "#E87862", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Tomato red", "hex": "#D9533F", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Marigold", "hex": "#E6AD35", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Clear aqua", "hex": "#58BDB3", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Turquoise", "hex": "#169A9B", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Leaf green", "hex": "#77A64A", "garments": ["Shirt", "Trousers"]},
+      {"name": "Warm sky", "hex": "#72B4D3", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Camel", "hex": "#B7834C", "garments": ["Trousers", "Jacket"]},
+      {"name": "Warm navy", "hex": "#344C67", "garments": ["Trousers", "Jacket"]},
+      {"name": "Light camel", "hex": "#D2AD7C", "garments": ["Trousers", "Jacket"]},
+      {"name": "Apple green", "hex": "#9DBD55", "garments": ["T-shirt", "Jacket"]},
+      {"name": "Warm rose", "hex": "#D78078", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Chocolate", "hex": "#694331", "garments": ["Trousers", "Jacket"]},
+      {"name": "Cream", "hex": "#FFF4D8", "garments": ["Shirt", "T-shirt"]}
+    ],
+    "use_with_care": [
+      {"name": "Icy lavender", "hex": "#C7C4E2", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Blue-grey", "hex": "#788A9A", "garments": ["Trousers", "Jacket"]},
+      {"name": "Black", "hex": "#242424", "garments": ["Trousers", "Jacket"]}
+    ]
+  },
+  "Summer": {
+    "description": "Soft, cool colors with a gentle, blended feel.",
+    "recommended": [
+      {"name": "Soft white", "hex": "#F2F0EA", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Dusty rose", "hex": "#C98791", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Soft berry", "hex": "#A85B78", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Mauve", "hex": "#A77D99", "garments": ["Shirt", "Jacket", "Dress"]},
+      {"name": "Powder blue", "hex": "#9DB8D1", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Denim blue", "hex": "#607F9D", "garments": ["Trousers", "Jacket"]},
+      {"name": "Slate blue", "hex": "#687B99", "garments": ["Shirt", "Jacket"]},
+      {"name": "Soft navy", "hex": "#45566F", "garments": ["Trousers", "Jacket"]},
+      {"name": "Sage", "hex": "#9BAE9A", "garments": ["Shirt", "Trousers"]},
+      {"name": "Sea glass", "hex": "#76AAA5", "garments": ["T-shirt", "Jacket"]},
+      {"name": "Plum", "hex": "#75506C", "garments": ["Trousers", "Jacket"]},
+      {"name": "Rose brown", "hex": "#9B7774", "garments": ["Trousers", "Jacket"]},
+      {"name": "Cool taupe", "hex": "#968A86", "garments": ["Trousers", "Jacket"]},
+      {"name": "Soft raspberry", "hex": "#B75B72", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Lavender", "hex": "#B4A7C6", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Pine", "hex": "#466C68", "garments": ["Trousers", "Jacket"]}
+    ],
+    "use_with_care": [
+      {"name": "Neon orange", "hex": "#FF5A00", "garments": ["T-shirt", "Jacket"]},
+      {"name": "Bright yellow", "hex": "#F5D000", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Optic white", "hex": "#FFFFFF", "garments": ["Shirt", "T-shirt"]}
+    ]
+  },
+  "Autumn": {
+    "description": "Rich, earthy colors with warm, softened depth.",
+    "recommended": [
+      {"name": "Oatmeal", "hex": "#D7C6A7", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Rust", "hex": "#A94F32", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Terracotta", "hex": "#C46E50", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Burnt orange", "hex": "#C26424", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Mustard", "hex": "#B58A2E", "garments": ["Shirt", "Trousers"]},
+      {"name": "Olive", "hex": "#747438", "garments": ["Trousers", "Jacket"]},
+      {"name": "Moss", "hex": "#68734A", "garments": ["Shirt", "Jacket"]},
+      {"name": "Forest", "hex": "#365649", "garments": ["Trousers", "Jacket"]},
+      {"name": "Teal", "hex": "#34716E", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Petrol blue", "hex": "#356579", "garments": ["Trousers", "Jacket"]},
+      {"name": "Warm burgundy", "hex": "#713D3D", "garments": ["Trousers", "Jacket"]},
+      {"name": "Cognac", "hex": "#9B623D", "garments": ["Trousers", "Jacket"]},
+      {"name": "Warm plum", "hex": "#754D5C", "garments": ["Shirt", "Jacket", "Dress"]},
+      {"name": "Camel", "hex": "#B7834C", "garments": ["Trousers", "Jacket"]},
+      {"name": "Chocolate", "hex": "#594033", "garments": ["Trousers", "Jacket"]},
+      {"name": "Warm cream", "hex": "#EAE0CB", "garments": ["Shirt", "T-shirt"]}
+    ],
+    "use_with_care": [
+      {"name": "Icy pink", "hex": "#E8C9D1", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Cool silver", "hex": "#BFC2C5", "garments": ["Jacket", "Trousers"]},
+      {"name": "Electric blue", "hex": "#245BDB", "garments": ["T-shirt", "Jacket"]}
+    ]
+  },
+  "Winter": {
+    "description": "Clear, cool colors with crisp contrast and jewel-like accents.",
+    "recommended": [
+      {"name": "Bright white", "hex": "#FFFFFF", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Black", "hex": "#1D1D20", "garments": ["Trousers", "Jacket"]},
+      {"name": "True red", "hex": "#C9273B", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Fuchsia", "hex": "#C02B75", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Berry", "hex": "#8F2852", "garments": ["Shirt", "Jacket", "Dress"]},
+      {"name": "Emerald", "hex": "#087A60", "garments": ["T-shirt", "Jacket", "Dress"]},
+      {"name": "Jade", "hex": "#15958A", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Cobalt", "hex": "#2853B8", "garments": ["T-shirt", "Jacket"]},
+      {"name": "Icy blue", "hex": "#B7D7E8", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Navy", "hex": "#202F53", "garments": ["Trousers", "Jacket"]},
+      {"name": "Amethyst", "hex": "#7551A1", "garments": ["Shirt", "Jacket", "Dress"]},
+      {"name": "Pine", "hex": "#175A4B", "garments": ["Trousers", "Jacket"]},
+      {"name": "Cool charcoal", "hex": "#43434A", "garments": ["Trousers", "Jacket"]},
+      {"name": "Ruby", "hex": "#A21F38", "garments": ["Shirt", "T-shirt"]},
+      {"name": "Icy pink", "hex": "#E6C6D9", "garments": ["Shirt", "T-shirt", "Dress"]},
+      {"name": "Blue spruce", "hex": "#245E73", "garments": ["Trousers", "Jacket"]}
+    ],
+    "use_with_care": [
+      {"name": "Warm camel", "hex": "#B7834C", "garments": ["Trousers", "Jacket"]},
+      {"name": "Dusty beige", "hex": "#C7B8A2", "garments": ["Shirt", "Trousers"]},
+      {"name": "Muted olive", "hex": "#77784A", "garments": ["Trousers", "Jacket"]}
+    ]
+  }
+}
