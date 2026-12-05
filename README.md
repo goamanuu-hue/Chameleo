@@ -1,6 +1,6 @@
-# ToneMatch — Personal Color Analyzer
+# Chameleo — AI Skin Tone & Color Suggestor
 
-ToneMatch is a local Streamlit app that samples approximate visible skin color from a portrait and suggests clothing colors to explore. It is an educational style tool—not a definitive personal-color assessment.
+Chameleo is a local Streamlit app that samples approximate visible skin color from a portrait and suggests clothing colors to explore. It is an educational style tool—not a definitive personal-color assessment.
 
 ## Features
 
